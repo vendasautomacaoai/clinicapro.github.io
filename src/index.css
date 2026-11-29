@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+:root {
+  --clinic-primary: #0EA5E9;
+  --clinic-secondary: #0284C7;
+}
+
+@layer utilities {
+  .bg-\[\#0EA5E9\] {
+    background-color: var(--clinic-primary) !important;
+  }
+  .hover\:bg-\[\#0284C7\]:hover {
+    background-color: var(--clinic-secondary) !important;
+  }
+  .text-\[\#0EA5E9\] {
+    color: var(--clinic-primary) !important;
+  }
+  .text-\[\#0284C7\] {
+    color: var(--clinic-secondary) !important;
+  }
+  .hover\:text-\[\#0EA5E9\]:hover {
+    color: var(--clinic-primary) !important;
+  }
+  .hover\:text-\[\#0284C7\]:hover {
+    color: var(--clinic-secondary) !important;
+  }
+  .border-\[\#0EA5E9\] {
+    border-color: var(--clinic-primary) !important;
+  }
+  .hover\:border-\[\#0EA5E9\]:hover {
+    border-color: var(--clinic-primary) !important;
+  }
+  .focus\:border-\[\#0EA5E9\]:focus {
+    border-color: var(--clinic-primary) !important;
+  }
+  .focus\:ring-\[\#0EA5E9\]:focus {
+    --tw-ring-color: var(--clinic-primary) !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
